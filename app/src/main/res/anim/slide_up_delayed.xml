@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillAfter="true"
+    android:interpolator="@android:anim/decelerate_interpolator">
+
+    <!-- This animation is identical to the first one, but with one key difference... -->
+
+    <translate
+        android:fromYDelta="10%p"
+        android:toYDelta="0"
+        android:duration="800"
+        android:startOffset="300" /> <!-- ...the startOffset attribute! -->
+
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="800"
+        android:startOffset="300" /> <!-- This waits 300ms before starting the animation. -->
+
+</set>

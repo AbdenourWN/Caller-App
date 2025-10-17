@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillAfter="true"
+    android:interpolator="@android:anim/decelerate_interpolator">
+
+    <!--
+        This animates the view's position on the Y-axis (vertical).
+        fromYDelta="10%p": Start from a position 10% of the parent's height BELOW its final spot.
+        toYDelta="0": End at its natural, final position.
+        duration: How long the animation takes in milliseconds.
+    -->
+    <translate
+        android:fromYDelta="10%p"
+        android:toYDelta="0"
+        android:duration="800" />
+
+    <!--
+        This animates the view's transparency (fades it in).
+        fromAlpha="0.0": Start completely transparent.
+        toAlpha="1.0": End completely opaque.
+    -->
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="800" />
+
+</set>

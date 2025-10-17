@@ -1,0 +1,68 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CallerApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="CustomMaterialDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <!-- Define the shape with rounded corners -->
+        <item name="shapeAppearanceOverlay">@style/DialogShapeAppearance</item>
+
+        <!-- Use the lighter dark surface color for the dialog background -->
+        <item name="colorSurface">#1c2e1f</item>
+
+        <!-- Point to our custom text styles -->
+        <item name="materialAlertDialogTitleTextStyle">@style/DialogTitleText</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/DialogBodyText</item>
+
+        <!-- Style the buttons -->
+        <item name="buttonBarPositiveButtonStyle">@style/DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogButton</item>
+    </style>
+
+    <!-- 2. The Shape Appearance Style. This is where you set the corner radius. -->
+    <style name="DialogShapeAppearance" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- 3. Custom text styles for the dialog's content -->
+    <style name="DialogTitleText" parent="MaterialAlertDialog.Material3.Title.Text">
+        <!-- Use white for the title for high contrast -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="DialogBodyText" parent="MaterialAlertDialog.Material3.Body.Text">
+        <!-- Use the light grey secondary text color for the body -->
+        <item name="android:textColor">#B0BEC5</item>
+    </style>
+
+    <!-- 4. Custom style for the dialog buttons ("Save", "Cancel", "Yes", "No") -->
+    <style name="DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <!-- Use the vibrant green to make the action buttons stand out -->
+        <item name="android:textColor">#00C853</item>
+        <item name="rippleColor">#4000C853</item>
+    </style>
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#121212</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/splash_phone_icon2_round</item>
+        <item name="postSplashScreenTheme">@style/Theme.CallerApp</item>
+    </style>
+
+    <style name="ShapeAppearance.App.CircleImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
